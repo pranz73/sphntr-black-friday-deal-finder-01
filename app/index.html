@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Find — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder. Sixteen real deals from Best Buy, Walmart, Amazon and Target, each checked Friday afternoon, 27 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Black Friday &middot; Cyber Monday &middot; 27&ndash;30 Nov 2026</p>
+    <h1>Friday Find</h1>
+    <p class="tagline">Real Black Friday deals, checked — not just marked down. Every price below was read in The Shortcut&rsquo;s Black Friday roundup on Friday afternoon, 27 November 2026.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="field search-field">
+      <span>Search deals</span>
+      <input id="search" type="search" placeholder="Try &ldquo;TV&rdquo;, &ldquo;Sony&rdquo; or &ldquo;headphones&rdquo;" autocomplete="off">
+    </label>
+    <label class="field">
+      <span>Category</span>
+      <select id="category">
+        <option value="all">All categories</option>
+        <option value="TVs">TVs</option>
+        <option value="headphones">Headphones</option>
+        <option value="gaming">Gaming</option>
+        <option value="phones and tablets">Phones and tablets</option>
+        <option value="smart home">Smart home</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Store</span>
+      <select id="store">
+        <option value="all">All stores</option>
+        <option value="Best Buy">Best Buy</option>
+        <option value="Walmart">Walmart</option>
+        <option value="Amazon">Amazon</option>
+        <option value="Target">Target</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Discount at least</span>
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="15">15% off or more</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Product A to Z</option>
+      </select>
+    </label>
+  </section>
+
+  <p id="summary" class="summary" aria-live="polite"></p>
+
+  <section id="deals" class="grid" aria-label="Deals"></section>
+  <p id="empty" class="empty" hidden>No deals match that search. Try a different word, store, or a smaller discount.</p>
+
+  <section class="howto">
+    <h2>How to read a deal here</h2>
+    <ul>
+      <li><strong class="chip chip-new-low">New low</strong> — the lowest price we have seen for that product.</li>
+      <li><strong class="chip chip-strong">Strong deal</strong> — a deep, genuine cut worth acting on.</li>
+      <li><strong class="chip chip-good">Good deal</strong> — a solid saving, not a headline cut.</li>
+      <li><strong class="chip chip-modest">Modest deal</strong> — a real saving, but a small one; only buy it if you wanted it anyway.</li>
+    </ul>
+    <p>Discounts are worked out from the two prices on each card, so you can check the maths yourself. &ldquo;From&rdquo; prices mean the cheapest model starts there.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2>Where the prices come from</h2>
+    <p>All 16 deals were found and checked in <a href="https://www.theshortcut.com/p/black-friday-deals">The Shortcut&rsquo;s Black Friday roundup</a> (updated Friday afternoon, 27 November 2026), which names the store for each deal. Prices can change or sell out; check the store before you buy.</p>
+    <p>Each card&rsquo;s &ldquo;View deal&rdquo; button opens that roundup, which links each deal on to its store. We link to the roundup rather than guessing at a store product page we did not verify.</p>
+    <p>Best Buy doorbusters end Saturday 28 November; Walmart and Target sales end Sunday 29 November; Amazon&rsquo;s Black Friday Week ends Monday 30 November (Cyber Monday).</p>
+    <p class="small">Friday Find is an independent deal finder. It is not affiliated with Best Buy, Walmart, Amazon, Target, or The Shortcut. No prices are invented here.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

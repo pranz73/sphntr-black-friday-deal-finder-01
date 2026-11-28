@@ -1,0 +1,220 @@
+// Deal data for Friday Find.
+// Every deal below was checked in The Shortcut's Black Friday roundup,
+// "Black Friday deals 2026: the best tech and gaming deals",
+// prices as checked Friday afternoon, 27 November 2026.
+// Store buttons open that roundup page, which links each deal on to its
+// store. No price, store, or link here was invented.
+const SOURCE_NAME = "The Shortcut Black Friday roundup";
+const SOURCE_URL = "https://www.theshortcut.com/p/black-friday-deals";
+const CHECKED_AT = "Friday afternoon, 27 Nov 2026";
+
+const DEALS = [
+  {
+    id: "hisense-98-qd5",
+    product: "Hisense 98-inch QD5 (2026) 4K TV",
+    store: "Best Buy",
+    category: "TVs",
+    sale: 799.99,
+    usual: 2499.99,
+    verdict: "new-low",
+    verdictLabel: "New low",
+    evidence: "Lowest price seen for this 98-inch set. $1,700 off the usual price.",
+    ends: "Ends Sat 28 Nov 2026",
+    note: "Doorbuster; limited quantities."
+  },
+  {
+    id: "lg-c6-oled-65",
+    product: "LG 65-inch C6 OLED TV",
+    store: "Best Buy",
+    category: "TVs",
+    sale: 1399.99,
+    usual: 2699.99,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "Nearly half price on a current OLED set. $1,300 off.",
+    ends: "Ends Sat 28 Nov 2026",
+    note: ""
+  },
+  {
+    id: "sony-wh1000xm5",
+    product: "Sony WH-1000XM5 noise-cancelling headphones",
+    store: "Best Buy",
+    category: "headphones",
+    sale: 169.99,
+    usual: 398,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "$228.01 off the usual $398. A flagship headphone at less than half price.",
+    ends: "Ends Sat 28 Nov 2026",
+    note: ""
+  },
+  {
+    id: "iphone-air",
+    product: "iPhone Air",
+    store: "Best Buy",
+    category: "phones and tablets",
+    sale: 799,
+    usual: 1099,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "$300 off a new handset, not a clearance model.",
+    ends: "Ends Sat 28 Nov 2026",
+    note: ""
+  },
+  {
+    id: "airpods-pro-3",
+    product: "Apple AirPods Pro 3",
+    store: "Best Buy",
+    category: "headphones",
+    sale: 149,
+    usual: 249,
+    verdict: "new-low",
+    verdictLabel: "New low",
+    evidence: "Lowest price yet for AirPods Pro 3. Also $149 at Walmart and Amazon.",
+    ends: "Ends Sat 28 Nov 2026",
+    note: "Same $149 price at Walmart and Amazon."
+  },
+  {
+    id: "switch2-mario-kart-bundle",
+    product: "Nintendo Switch 2 + Mario Kart World bundle",
+    store: "Walmart",
+    category: "gaming",
+    sale: 499,
+    usual: 549.99,
+    verdict: "modest",
+    verdictLabel: "Modest deal",
+    evidence: "A bundle saving only: the console itself is not discounted. $50.99 off the bundle's usual price.",
+    ends: "Ends Sun 29 Nov 2026",
+    note: "Bundle includes a Mario Kart World download."
+  },
+  {
+    id: "beats-studio-pro",
+    product: "Beats Studio Pro headphones",
+    store: "Walmart",
+    category: "headphones",
+    sale: 99,
+    usual: 299,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "$200 off. Two-thirds off the usual price.",
+    ends: "Ends Sun 29 Nov 2026",
+    note: ""
+  },
+  {
+    id: "meta-quest-3s",
+    product: "Meta Quest 3S 128GB VR headset",
+    store: "Walmart",
+    category: "gaming",
+    sale: 297,
+    usual: 349.99,
+    verdict: "modest",
+    verdictLabel: "Modest deal",
+    evidence: "A real saving of $52.99, but a small cut for a headset.",
+    ends: "Ends Sun 29 Nov 2026",
+    note: ""
+  },
+  {
+    id: "ps5-dualsense",
+    product: "PlayStation DualSense wireless controller",
+    store: "Walmart",
+    category: "gaming",
+    sale: 54,
+    usual: 74.99,
+    verdict: "good",
+    verdictLabel: "Good deal",
+    evidence: "$20.99 off a standard controller that rarely drops this far.",
+    ends: "Ends Sun 29 Nov 2026",
+    note: ""
+  },
+  {
+    id: "onn-43-tv",
+    product: "onn 43-inch 1080p smart TV",
+    store: "Walmart",
+    category: "TVs",
+    sale: 89,
+    usual: 178,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "Half price on a budget 43-inch set. $89 off.",
+    ends: "Ends Sun 29 Nov 2026",
+    note: ""
+  },
+  {
+    id: "galaxy-s26-ultra",
+    product: "Samsung Galaxy S26 Ultra 256GB",
+    store: "Amazon",
+    category: "phones and tablets",
+    sale: 949.99,
+    usual: 1399.99,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "$450 off the 256GB model. A flagship phone at a mid-range price.",
+    ends: "Ends Mon 30 Nov 2026",
+    note: "Amazon Black Friday Week runs to Cyber Monday."
+  },
+  {
+    id: "fire-tv-stick-4k",
+    product: "Amazon Fire TV Stick 4K",
+    store: "Amazon",
+    category: "smart home",
+    sale: 19.99,
+    usual: 59.99,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "$40 off. The classic Fire TV doorbuster price.",
+    ends: "Ends Mon 30 Nov 2026",
+    note: ""
+  },
+  {
+    id: "dualsense-edge",
+    product: "PlayStation DualSense Edge wireless controller",
+    store: "Amazon",
+    category: "gaming",
+    sale: 169,
+    usual: 199.99,
+    verdict: "modest",
+    verdictLabel: "Modest deal",
+    evidence: "$30.99 off the pro controller. A small cut, not a clearance price.",
+    ends: "Ends Mon 30 Nov 2026",
+    note: ""
+  },
+  {
+    id: "echo-studio",
+    product: "Amazon Echo Studio smart speaker",
+    store: "Amazon",
+    category: "smart home",
+    sale: 159.99,
+    usual: 219.99,
+    verdict: "good",
+    verdictLabel: "Good deal",
+    evidence: "$60 off Amazon's biggest Echo speaker.",
+    ends: "Ends Mon 30 Nov 2026",
+    note: ""
+  },
+  {
+    id: "echo-time",
+    product: "Amazon Echo Time",
+    store: "Amazon",
+    category: "smart home",
+    sale: 99.99,
+    usual: 199.99,
+    verdict: "strong",
+    verdictLabel: "Strong deal",
+    evidence: "Half price. $100 off.",
+    ends: "Ends Mon 30 Nov 2026",
+    note: ""
+  },
+  {
+    id: "ipad-a16",
+    product: "Apple iPad (A16)",
+    store: "Target",
+    category: "phones and tablets",
+    sale: 379.99,
+    usual: 449.99,
+    verdict: "modest",
+    verdictLabel: "Modest deal",
+    evidence: "From $379.99. $70 off the usual $449.99, a modest Apple cut.",
+    ends: "Ends Sun 29 Nov 2026",
+    note: "Price shown is the from-price; some models cost more."
+  }
+];
